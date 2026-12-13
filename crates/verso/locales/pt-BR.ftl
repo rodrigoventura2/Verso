@@ -400,12 +400,12 @@ usb-title = USB ligado
 usb-message =
     { $device ->
         [Kindle] Pode continuar a ler enquanto o Kindle carrega. Saia do Verso para transferir livros do computador.
-       *[other] Pode continuar a ler enquanto o dispositivo carrega. Saia do Verso para voltar a { $device }, ligar ao computador e transferir livros.
+       *[other] Pode continuar a ler enquanto o dispositivo carrega. Saia do Verso para voltar ao { $device }, ligar ao computador e transferir livros.
     }
 usb-exit-button =
     { $device ->
         [Kindle] Sair para ligar ao computador
-       *[other] Voltar a { $device }
+       *[other] Voltar ao { $device }
     }
 usb-keep-reading = Continuar lendo
 sleep-refused-downloading = Não é possível suspender enquanto uma atualização está sendo transferida
